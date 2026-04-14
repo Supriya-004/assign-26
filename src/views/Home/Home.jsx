@@ -1,14 +1,13 @@
 import React from "react";
 import "./Home.css";
 
-// ✅ correct paths (small 'components')
+
 import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import BodyContainer from "../../components/BodyContainer/BodyContainer";
 import ProductCard from "../../components/ProductCard/ProductCard";
 import PageTitle from "../../components/PageTitle/PageTitle";
 
-// ✅ config
 import { PRODUCTS } from "../../config";
 
 function Home() {
